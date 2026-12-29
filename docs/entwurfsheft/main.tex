@@ -1,0 +1,44 @@
+% !TeX root = main.tex
+%Dies ist die Hauptseite des Dokumentes. Es werden u. a. alle Kapitel,
+%Einstellung im Header eingebunden.  Veränderungen müssen in folgenden Dateien
+%vorgenommen werden:
+      %- config.tex
+      %- einzelne Kapitel (evtl. erweitern)
+
+\input{common/layout}           % Diese Datei enthält alle
+                                           % Layouteinstellungen
+\newcommand{\dokumentTitel}{Entwurfsheft}
+\input{common/config}
+
+\makeglossaries
+
+%------Beginn des Gesamtdokumentes----------------------------------------------
+\begin{document}
+
+%------Eingebundene Seiten, Verzeichnisse bzw. Kapitel--------------------------
+\include{common/titelseite}                       % Titelseite
+
+\include{chapters/11_glossar}
+
+\tableofcontents                           % Inhaltsverzeichnis wird automatisch
+                                           % generiert
+\listoffigures
+\newpage
+%\listoftodos[Notes]
+
+\include{chapters/01_einleitung}
+\include{chapters/02_frameworks_libaries}
+\include{chapters/04_aufbau}
+\include{chapters/05_view}
+\include{chapters/06_controller}
+\include{chapters/07_services}
+\include{chapters/08_data}
+\include{chapters/09_data_model}
+\include{chapters/10_ablaeufe}
+      
+% Dazu jeweils Tests
+
+\printglossaries
+
+%------Ende des Dokumentes------------------------------------------------------
+\end{document}

@@ -1,0 +1,42 @@
+%!TEX root = ../Pflichtenheft.tex
+
+\chapter{Produktdaten}
+\label{chap:product_data}
+
+Die Anwendung verwendet den Server als zentralen Speicherort für alle Daten.
+Die Daten werden in einer \gls{PostgreSQL}-Datenbank gespeichert.
+Auf dem Client werden nur temporäre Daten gespeichert, die für die Funktionalität der Anwendung notwendig sind.
+
+
+\subsection*{Clientdaten}
+\begin{itemize}
+    \item Anmeldungscookie (falls die anmeldung via Gastkonto ist).
+          Diese laufen nach 30 Tagen ab.
+    \item Zustand der Anwendung (z.B.\ aktuelle Seite, geöffnete Dialoge)
+\end{itemize}
+
+\subsection*{Serverdaten}
+\begin{itemize}
+    \item Daten der Nutzenden (dauerhaft gespeichert)
+    \begin{itemize}
+        \item Kontoname (oder \textit{Gast} für Gastkonto)
+        \item E-Mail-Adresse
+        \item OAuth- oder Cookie-Token
+        \item Blockierungsstatus (wahr oder falsch)
+    \end{itemize}
+    \item Ereignisdaten (30 Tage nach dem Termin werden diese Daten anonymisiert)
+    \begin{itemize}
+        \item Start- und Endzeitpunkt (Datenbank native Zeitdarstellung)
+        \item Beschreibung
+        \item Raum
+        \item Ersteller*in
+        \item Priorität
+        \item Kollaborationsmodus
+        \item E-Mail-Adresse
+    \end{itemize}
+    \item Raumdaten (dauerhaft gespeichert)
+    \begin{itemize}
+        \item Raumname
+        \item Öffnungszeiten
+    \end{itemize}
+\end{itemize}

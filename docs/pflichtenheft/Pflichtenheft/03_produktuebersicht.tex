@@ -1,0 +1,75 @@
+%!TEX root = ../Pflichtenheft.tex
+
+\chapter{Produktübersicht}
+\label{chap:product_overview}
+Um sich einen Überblick über die im Produkt enthaltenen Funktionen zu verschaffen, wird in diesem Kapitel eine Übersicht über die grundlegenden Funktionen in Form von Aktivitätsdiagrammen gegeben.
+Zudem werden die Betriebsbedingungen beschrieben.
+\section{Betriebsbedingungen}
+\begin{itemize}
+    \item Die Software soll in einem \gls{Docker}-\gls{Container} laufen.
+    \item Die Software soll weitgehend ohne Unterbrechung laufen.
+    \item Ständige Wartung ist nicht vorgesehen, die Software soll weitgehend autonom laufen.
+    \item Übliche Administrationsaufgaben sollen über die Administrationsoberfläche und ohne Neustart der Software möglich sein.
+    \item Die \gls{RAM}-Nutzung soll möglichst gering sein (Ideal: unter 1GB)
+\end{itemize}
+
+\newpage
+\section{Aktivitätsdiagramm-Diagramme}
+
+\subsection{Admin Funktionalität}
+In Abbildung \ref{fig:activity_diagram_admin} ist das Aktivitätsdiagramm für die Admin-Funktionalität dargestellt,
+welches die Musskriterien \ref{MK3}, \ref{MK4}, \ref{MK17}, \ref{MK18} und \ref{MK19} abdeckt,
+sowie die Produktfunktionen \ref{F100}, \ref{F10}, \ref{F30}, \ref{F50}, \ref{F60}, \ref{F90} und \ref{F110}.
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=\textwidth]{figures/activitydiagrams/adminfunk}
+    \caption{Aktivitätsdiagramm für die Admin-Funktionalität}
+    \label{fig:activity_diagram_admin}
+\end{figure}
+\clearpage
+\subsection{Anmeldeprozess}
+
+In Abbildung \ref{fig:activity_diagram_login} ist das Aktivitätsdiagramm für den Anmeldeprozess dargestellt,
+welches die Musskriterien \ref{MK2} und \ref{MK17} abdeckt, sowie die Produktfunktionen \ref{F20} und \ref{F100}.
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=\textwidth]{figures/activitydiagrams/anmeldeprozess}
+    \caption{Aktivitätsdiagramm für den Anmeldeprozess}
+    \label{fig:activity_diagram_login}
+\end{figure}
+\clearpage
+\subsection{Termin erstellen}
+
+In Abbildung \ref{fig:activity_diagram_booking} ist das Aktivitätsdiagramm für das Erstellen eines Termins dargestellt,
+welches die Musskriterien \ref{MK2}, \ref{MK3}, \ref{MK5}, \ref{MK6}, \ref{MK9}, \ref{MK10}, \ref{MK12} und \ref{MK13} abdeckt,
+sowie die Produktfunktionen \ref{F20}, \ref{F30} und \ref{F40}.
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.7\textwidth]{figures/activitydiagrams/buchungerstellen}
+    \caption{Aktivitätsdiagramm für das Erstellen eines Termins}
+    \label{fig:activity_diagram_booking}
+\end{figure}
+
+
+\clearpage
+\subsection{Termine verwalten}
+In Abbildung \ref{fig:activity_diagram_booking_manage} ist das Aktivitätsdiagramm für das Verwalten von Terminen dargestellt,
+welches die Musskriterien \ref{MK2}, \ref{MK11} und \ref{MK16} abdeckt, sowie die Produktfunktionen \ref{F20} und \ref{F90}.
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.8\textwidth]{figures/activitydiagrams/buchungverwalten}
+    \caption{Aktivitätsdiagramm für das Verwalten von Terminen}
+    \label{fig:activity_diagram_booking_manage}
+\end{figure}
+
+\clearpage
+\subsection{Termin Ansicht}
+In Abbildung \ref{fig:activity_diagram_calendar} ist das Aktivitätsdiagramm für die Ansicht \textit{Termin} dargestellt,
+welches die Musskriterien \ref{MK2}, \ref{MK5}, \ref{MK8}, \ref{MK16}, \ref{MK17} und \ref{MK19} abdeckt,
+sowie die Produktfunktionen \ref{F20}, \ref{F50}, \ref{F90}, \ref{F100} und \ref{F130}.
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.8\textwidth]{figures/activitydiagrams/terminansicht}
+    \caption{Aktivitätsdiagramm für die Ansicht \textit{Termin}}
+    \label{fig:activity_diagram_calendar}
+\end{figure}

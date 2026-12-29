@@ -1,0 +1,87 @@
+%% Beispiel-Präsentation mit LaTeX Beamer im KIT-Design
+%% entsprechend den Gestaltungsrichtlinien vom 1. August 2020
+%%
+%% Siehe https://sdqweb.ipd.kit.edu/wiki/Dokumentvorlagen
+
+%% Beispiel-Präsentation
+\documentclass{sdqbeamer}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{tikz}
+\usepackage{amssymb}
+
+
+\lstdefinelanguage{GitLog}{
+  morekeywords={feat,fix,chore,ci,Merge,draft},
+  sensitive=false,
+  morecomment=[l]{\#}
+}
+
+\lstset{
+  language=GitLog,
+  basicstyle=\ttfamily,
+  keywordstyle=\color{blue},
+  commentstyle=\color{gray},
+  breaklines=true,
+  columns=fullflexible,
+  frame=single,
+  keepspaces=true,
+}
+
+\AtBeginSection[]{
+  \begin{frame}
+  \vfill
+  \centering
+  \begin{beamercolorbox}[]{title}
+    \centering\usebeamerfont{title}\huge\underline\insertsectionhead\par%
+  \end{beamercolorbox}
+  \vfill
+  \end{frame}
+}
+
+
+%% Titelbild
+\titleimage{banner_2020_kit}
+
+%% Gruppenlogo
+%\grouplogo{mylogo}
+
+%% Gruppenname und Breite (Standard: 50 mm)
+\groupname{Human-Computer Interaction and Accessibility}
+\groupnamewidth{50mm}
+\grouplogo{grouplogo.jpg}
+
+% Beginn der Präsentation
+
+\title[Solidarische Raumnutzung Abschlusspräsentation]{SOLI - Solidarische Raumnutzung}
+\subtitle{PSE-Projekt WS24/25}
+\author[]{Alexander Klee, Jannik Hönlinger, Johannes Frohnmeyer, Ben Steinle und Antonia Ammon}
+
+\date[26.\,3.\,2025]{26. März 2025}
+
+% Literatur
+ 
+\usepackage[citestyle=authoryear,bibstyle=numeric,hyperref,backend=biber]{biblatex}
+\usepackage{textcomp}
+\addbibresource{presentation.bib}
+\bibhang1em
+
+\begin{document}
+ 
+%Titelseite
+\KITtitleframe
+
+%Inhaltsverzeichnis
+%\begin{frame}{Inhaltsverzeichnis}
+%\tableofcontents
+%\end{frame}
+
+\include{chapters/01_einleitung}
+\include{chapters/02_teamarbeit}
+\include{chapters/03_tools}
+\include{chapters/04_features}
+\include{chapters/05_demo}
+
+\end{document}
